@@ -9,6 +9,7 @@
 [![Website](https://img.shields.io/badge/tuth.site-CBA6F7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tuth.site)
 [![GitHub followers](https://img.shields.io/github/followers/tranhoangtu-it?style=for-the-badge&logo=github&color=89b4fa)](https://github.com/tranhoangtu-it)
 [![AWS](https://img.shields.io/badge/AWS_Certified-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)](#-certifications)
+[![HL7 FHIR](https://img.shields.io/badge/HL7_FHIR-E44D26?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHRleHQgeD0iNCIgeT0iMTgiIGZpbGw9IndoaXRlIiBmb250LXNpemU9IjE0Ij7wn5SlPC90ZXh0Pjwvc3ZnPg==&logoColor=white)](https://hl7-international.verified.cv/en/verify/31193384084038)
 
 </div>
 
