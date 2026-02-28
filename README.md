@@ -4,10 +4,10 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=CBA6F7&center=true&vCenter=true&random=false&width=600&lines=Full-stack+Developer+%F0%9F%8C%90;Mobile+Developer+%F0%9F%93%B1;AI+%2F+ML+Engineer+%F0%9F%A4%96;Open+Source+Enthusiast+%F0%9F%92%9C)](https://git.io/typing-svg)
 
-[![Profile Views](https://komarev.com/ghpvc/?username=tranhoangtu-dev&color=cba6f7&style=for-the-badge&label=PROFILE+VIEWS)](https://github.com/tranhoangtu-dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/tranhoangtu-dev)
+[![Profile Views](https://komarev.com/ghpvc/?username=tranhoangtu-it&color=cba6f7&style=for-the-badge&label=PROFILE+VIEWS)](https://github.com/tranhoangtu-it)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/tranhoangtu-it)
 [![Website](https://img.shields.io/badge/tuth.site-CBA6F7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tuth.site)
-[![GitHub followers](https://img.shields.io/github/followers/tranhoangtu-dev?style=for-the-badge&logo=github&color=89b4fa)](https://github.com/tranhoangtu-dev)
+[![GitHub followers](https://img.shields.io/github/followers/tranhoangtu-it?style=for-the-badge&logo=github&color=89b4fa)](https://github.com/tranhoangtu-it)
 
 </div>
 
@@ -58,13 +58,13 @@ currently:
 
 <div align="center">
 
-<a href="https://github.com/tranhoangtu-dev">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=tranhoangtu-dev&show_icons=true&theme=catppuccin_mocha&hide_border=true&bg_color=00000000&rank_icon=github" />
-  <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=tranhoangtu-dev&theme=catppuccin_mocha&hide_border=true&background=00000000" />
+<a href="https://github.com/tranhoangtu-it">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=tranhoangtu-it&show_icons=true&theme=catppuccin_mocha&hide_border=true&bg_color=00000000&rank_icon=github" />
+  <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=tranhoangtu-it&theme=catppuccin_mocha&hide_border=true&background=00000000" />
 </a>
 
-<a href="https://github.com/tranhoangtu-dev">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tranhoangtu-dev&layout=compact&theme=catppuccin_mocha&hide_border=true&bg_color=00000000&langs_count=8" />
+<a href="https://github.com/tranhoangtu-it">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tranhoangtu-it&layout=compact&theme=catppuccin_mocha&hide_border=true&bg_color=00000000&langs_count=8" />
 </a>
 
 </div>
@@ -75,7 +75,7 @@ currently:
 
 <div align="center">
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=tranhoangtu-dev&theme=catppuccin_mocha&no-frame=true&no-bg=true&column=7)](https://github.com/ryo-ma/github-profile-trophy)
+[![trophy](https://github-profile-trophy.vercel.app/?username=tranhoangtu-it&theme=catppuccin_mocha&no-frame=true&no-bg=true&column=7)](https://github.com/ryo-ma/github-profile-trophy)
 
 </div>
 
@@ -86,9 +86,9 @@ currently:
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tranhoangtu-dev/tranhoangtu-dev/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tranhoangtu-dev/tranhoangtu-dev/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/tranhoangtu-dev/tranhoangtu-dev/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tranhoangtu-it/tranhoangtu-it/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tranhoangtu-it/tranhoangtu-it/output/github-snake.svg" />
+  <img alt="github-snake" src="https://raw.githubusercontent.com/tranhoangtu-it/tranhoangtu-it/output/github-snake-dark.svg" />
 </picture>
 
 </div>
@@ -97,7 +97,7 @@ currently:
 
 ## 📈 Activity Graph
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=tranhoangtu-dev&bg_color=1e1e2e&color=cba6f7&line=89b4fa&point=f5e0dc&area=true&area_color=cba6f7&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=tranhoangtu-it&bg_color=1e1e2e&color=cba6f7&line=89b4fa&point=f5e0dc&area=true&area_color=cba6f7&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 ---
 
@@ -105,10 +105,10 @@ currently:
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/tranhoangtu-dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/tranhoangtu-it)
 [![Website](https://img.shields.io/badge/Website-CBA6F7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tuth.site)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact@tuth.site)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tranhoangtu-dev)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tranhoangtu-it)
 
 </div>
 

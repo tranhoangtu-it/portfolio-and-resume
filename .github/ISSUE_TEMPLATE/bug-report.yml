@@ -3,7 +3,7 @@ description: Report a bug or unexpected behavior
 title: "[Bug]: "
 labels: ["bug", "triage"]
 assignees:
-  - tranhoangtu-dev
+  - tranhoangtu-it
 body:
   - type: markdown
     attributes:
