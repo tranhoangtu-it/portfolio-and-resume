@@ -1,242 +1,76 @@
-<!-- Header -->
-<div align="center">
-  <h1>👋 Trần Hoàng Tú (Tu Tran Hoang)</h1>
-  <p><strong>"Be the change that you want to see in the world."</strong></p>
-  
-  <!-- Contact Information -->
-  <p>
-    <a href="mailto:tranhoangtu.it@gmail.com">✉️ tranhoangtu.it@gmail.com</a> •
-    <a href="tel:+84822346193">📱 +84 822346193</a> •
-    🇻🇳 Hanoi, Vietnam
-  </p>
-  
-  <!-- Social Links -->
-  <p>
-    <a href="https://www.linkedin.com/in/tutranhoang-it"><strong>LinkedIn</strong></a> •
-    <a href="https://github.com/tranhoangtu-it"><strong>GitHub</strong></a> •
-    <a href="https://tuth.site"><strong>Website</strong></a>
-  </p>
-</div>
+# TRAN HOANG TU (TU TRAN HOANG)
+
+**Senior Backend, Cloud & AI Systems Engineer**  
+10+ Years Experience · AWS Solutions Architect & HL7 FHIR Certified  
+Hanoi, Vietnam (UTC+7 · Async Remote Worldwide) · `tranhoangtu.it@gmail.com` · `+84 946 611 993`  
+GitHub: [github.com/tranhoangtu-it](https://github.com/tranhoangtu-it) · LinkedIn: [linkedin.com/in/tutranhoang-it](https://www.linkedin.com/in/tutranhoang-it) · Portfolio: [tuth.site](https://tuth.site)
 
 ---
 
-## 🎯 Professional Summary
+## PROFESSIONAL SUMMARY
 
-Experienced Software Engineer with a proven track record in leading technical teams and delivering enterprise-grade solutions. Specialized in:
-
-- **Backend Development**: .NET Core/.NET 6+, microservices architecture, API design
-- **AI Development**: Integration and optimization of AI systems
-- **Healthcare Systems**: HL7 FHIR standards compliance and healthcare integration
-- **Distributed Systems**: High-performance systems design and optimization
-- **Cloud Infrastructure**: Microsoft Azure, Amazon Web Services (AWS)
-- **Leadership**: Technical team management and mentoring
-
-A **GitHub Developer Program Member** committed to building scalable, maintainable solutions and contributing to the open-source community.
+Senior Software Engineer and Technical Lead with **10+ years of production experience** architecting high-throughput **FinTech**, **Healthcare (HL7 FHIR)**, **Enterprise ERP**, and **AI Agent / Edge** systems. Proven track record leading engineering teams of 15–30+ developers, modernizing mission-critical legacy platforms to **.NET Core / .NET 6+, TypeScript/React/Next.js, PostgreSQL/MSSQL, Redis, Elasticsearch, and AWS/Azure**, and building production **Python, Go, and Rust** tooling for LLM observability, security proxies, and developer infrastructure. Specialized in **asynchronous, spec-driven remote delivery** with clean architecture, automated verification, and rapid production debugging.
 
 ---
 
-## 💼 Professional Experience
+## CERTIFICATIONS
 
-### **OmiNext** — Senior Software Engineer
-**October 2023 - Present | Hanoi, Vietnam**
-
-- Lead the development and code review of medical products for Japanese customers using .NET technology
-- Manage requirements analysis, technology research, and architecture design for enterprise healthcare solutions
-- Build and mentor development teams (15+ members), optimizing team capacity and work efficiency
-- Coordinate cross-functional teams to deliver high-quality products on schedule
-
-**Tech Stack**: .NET 6+, ReactJS, ASP.NET, MSSQL, Elasticsearch, MongoDB, Redis, Azure, AWS
+- **AWS Certified Solutions Architect – Associate**
+- **HL7 FHIR Implementer: Foundational Certification** — [Verified Credential](https://hl7-international.verified.cv/en/verify/31193384084038)
+- **Microsoft Certified Associate**
 
 ---
 
-### **VIETNAM FIINGROUP JOINT STOCK COMPANY** — Senior Software Engineer
-**March 2022 - September 2023 | Hanoi, Vietnam**
+## CORE TECHNICAL SKILLS
 
-- Engineered the new web version of FiinPro-X and FiinGate v2 platforms for financial analysis
-- Optimized user experience and implemented prominent features for investment research platform
-- Managed high-volume financial databases with real-time data streaming capabilities
-- Provided architecture design and technical guidance to development team (6 members)
-
-**Tech Stack**: .NET 6, ReactJS, MSSQL, Elasticsearch, MongoDB, Redis
-
----
-
-### **FPT COMPANY** — Senior Engineer / Team Lead / Tech Lead
-**January 2018 - March 2022 | Hanoi, Vietnam**
-
-- Led the complete implementation of enterprise ERP projects and multiple modules
-- Integrated ERP systems with e-invoicing platforms, third-party services, and banking systems
-- Developed comprehensive factory management software (personnel, inventory, warehouse management)
-- Executed successful migration of legacy systems from VB6 to VB.NET
-- Mentored and led development team of 30+ engineers
-
-**Tech Stack**: Azure Cloud, VB.NET, C#, .NET Core, Oracle Database, Oracle Forms
+- **Languages**: C# (.NET Core / .NET 6–8), TypeScript / JavaScript, Python, Go, Rust, SQL (MSSQL, PostgreSQL, Oracle), C++, VB.NET
+- **Backend & Distributed Systems**: ASP.NET Core, Node.js, FastAPI, Microservices, Event-Driven Architecture (RabbitMQ, EventBus), REST & GraphQL APIs, Protobuf, Multi-Tenant SaaS & PostgreSQL Row-Level Security (RLS)
+- **Frontend & Edge**: React, Next.js 15, Angular, Tailwind CSS, Cloudflare Workers / Pages / R2 / KV
+- **Databases & Search**: Microsoft SQL Server, PostgreSQL, Oracle DB, MongoDB, Redis, Elasticsearch
+- **Cloud, DevOps & Security**: AWS (EC2, RDS, S3), Microsoft Azure, Azure DevOps, Docker, CI/CD, Linux/macOS, OAuth/Code Signing
+- **AI & Specialized Domains**: LLM Agents, Model Context Protocol (MCP), RAG Pipelines, Healthcare Interoperability (HL7 FHIR / JP-Core), Financial Market Data Streaming, E-Invoicing (Peppol BIS 3.0, UBL 2.1, Digital Signatures)
 
 ---
 
-### **3S INTERSOFT** — Junior Software Engineer
-**December 2016 - January 2018 | Hanoi, Vietnam**
+## PROFESSIONAL EXPERIENCE
 
-- Developed customer management system with comprehensive testing
-- Created and executed detailed project work plans with flexibility for requirement changes
-- Contributed to team projects with focus on code quality and best practices
+### **OmiNext (OmiGroup)** — *Senior Software Engineer / Group Leader*  
+**Oct 2023 – Present | Hanoi, Vietnam (Japanese Healthcare Clients)**
+- Led architecture design, technical research, code reviews, and end-to-end delivery of enterprise **medical and healthcare systems** for Japanese clients.
+- Built and mentored a cross-functional engineering team of **15+ developers**, optimizing sprint throughput, code quality, and release reliability.
+- Engineered HL7 FHIR-compliant data workflows and scalable backend services using **.NET 6+, ASP.NET Core, ReactJS, MSSQL, Elasticsearch, MongoDB, Redis, Azure, and AWS**.
 
-**Tech Stack**: C#, .NET Core, MSSQL, PostgreSQL
+### **Vietnam FiinGroup JSC** — *Senior Software Engineer*  
+**Mar 2022 – Sep 2023 | Hanoi, Vietnam**
+- Architected and delivered core backend services for **FiinPro-X** (bond & investment research platform) and **FiinGate v2** (enterprise financial analytics and risk management).
+- Engineered high-volume financial databases and real-time market data streaming pipelines serving institutional analysts.
+- Guided a 6-engineer team on architecture, query tuning, and distributed caching with **.NET 6, ReactJS, MSSQL, Elasticsearch, MongoDB, Redis, and EventBus**.
 
----
+### **FPT Software & FPT Information System** — *Senior Engineer / Team Lead / Tech Lead*  
+**Jan 2018 – Mar 2022 *(Intern: Oct 2016 – Dec 2016)* | Hanoi, Vietnam**
+- Led engineering teams of **up to 30+ developers** across large-scale **Enterprise ERP** implementations (EVN, manufacturing, inventory, purchasing, sales & distribution, warranty, and multi-subsidiary tax/fee aggregation).
+- Integrated core ERP platforms with **electronic invoicing (e-invoicing), digital signatures, and banking payment gateways**.
+- Executed mission-critical **legacy modernization**: migrated Oracle ERP modules and VB6 desktop applications to **.NET Core / .NET 6, Angular/React, Microservices, RabbitMQ/EventBus, Azure DevOps, and MSSQL**.
 
-### **FPT COMPANY** — Intern
-**October 2016 - December 2016 | Hanoi, Vietnam**
-
-- Participated in enterprise-scale website migration from Lotus Notes to SharePoint
-- Collaborated with team of 20+ engineers on legacy system modernization
-
----
-
-## 🛠️ Technical Skills
-
-### **Languages**
-- C# (.NET / .NET Core / .NET 6+)
-- Python
-- TypeScript / JavaScript
-- Go
-- C++
-- Lua
-- VB.NET / VB6
-
-### **Backend & Frameworks**
-- ASP.NET Core / ASP.NET MVC
-- Microservices Architecture
-- REST APIs & GraphQL
-- Event-Driven Architecture
-- SOLID Principles & Design Patterns
-
-### **Frontend**
-- React / ReactJS
-- TypeScript
-- Responsive Design
-
-### **Databases**
-- SQL Server (MSSQL)
-- PostgreSQL
-- MongoDB
-- Oracle Database
-- Redis (Caching)
-- Elasticsearch (Search & Analytics)
-
-### **Cloud & DevOps**
-- Microsoft Azure
-- Amazon Web Services (AWS)
-- Docker & Container Orchestration
-- CI/CD Pipelines
-
-### **Specialized Domains**
-- **Healthcare**: HL7 FHIR Standards
-- **ERP Systems**: Enterprise Resource Planning implementation
-- **E-invoicing Integration**: Electronic invoicing system integration
-- **Financial Systems**: Investment research platforms
-- **AI Integration**: AI system optimization
+### **3S Intersoft** — *Junior Software Engineer*  
+**Dec 2016 – Jan 2018 | Hanoi, Vietnam**
+- Developed and tested customer management systems and database migration pipelines (**MSSQL to PostgreSQL**) using **C#, .NET Core / MVC, MSSQL, and PostgreSQL**.
 
 ---
 
-## 📚 Education
+## SELECTED OPEN SOURCE & AI / SYSTEMS PROJECTS
 
-**FPT University** — Hanoi, Vietnam
-- **Degree**: Bachelor of Software Engineering
-- **Period**: September 2011 - March 2016
-
----
-
-## 🏆 Certifications & Achievements
-
-### **Professional Certifications**
-- ✅ [HL7 FHIR Implementer: Foundational Certification](https://hl7-international.verified.cv/en/verify/31193384084038)
-- ✅ **AWS Certified Solutions Architect - Associate**
-- ✅ **Microsoft Certified Associate**
-
-### **GitHub Achievements**
-- 🦈 Pull Shark ×2
-- 👥 Pair Extraordinaire ×2
-- 🎯 YOLO
-- 👨‍💻 GitHub Developer Program Member
+- **MedAgent (`medagent`)** *(Python, PostgreSQL, Protobuf, Multi-Agent)* — Secure healthcare multi-agent assistant enforcing **PostgreSQL Row-Level Security (RLS)** tenant isolation and typed Protobuf contracts.
+- **AgentLens (`agentlens`)** *(Python)* — Self-hosted observability platform for AI agents: traces tool calls, visualizes decision trees, and debugs multi-step agent runs.
+- **KVGuard (`kvguard`)** *(Rust)* — High-performance local proxy and TUI that detects 1-token prompt/KV cache prefix misses and auto-heals LLM requests across Anthropic, OpenAI, llama.cpp, and Ollama.
+- **TwoKey (`twokey`)** *(Go)* — Local security proxy enforcing a two-person approval rule before AI agents execute destructive cloud API calls.
+- **MCPMan (`mcpman`) & ClawLeak (`clawleak`)** *(TypeScript / Go)* — Cross-IDE MCP server package manager (46 CLI commands) and secret-leak scanner/redactor for AI coding tools.
+- **PR Risk Scorer (`pr-risk-scorer`)** *(Python)* — Automated GitHub Pull Request risk analyzer (0–100 score) using static and quality analyzers.
+- **Peppol/UBL E-Invoice Parser & FHIR Validator Web** — Standards-compliant XML validators for Peppol BIS 3.0 / UBL 2.1 / Vietnam e-invoices and HL7 FHIR (JP-Core).
+- **Open-Source Upstream Contributions**: Implemented SOCKS5 proxy support (`httpx`) for Telegram channel in `HKUDS/nanobot` and fixed cross-platform Windows A2UI node resolution in `openclaw/openclaw`.
 
 ---
 
-## 💡 Open Source & Notable Projects
+## EDUCATION
 
-### **Popular Repositories**
-
-| Repository | Language | Description | Status |
-|------------|----------|-------------|---------|
-| [openbot](https://github.com/tranhoangtu-it/openbot) | Go | Autonomous bot framework | ⭐ 10 Stars |
-| [zsign-web](https://github.com/tranhoangtu-it/zsign-web) | C++ | Code signing tool | Active |
-| [testing-center](https://github.com/tranhoangtu-it/testing-center) | TypeScript | Testing infrastructure | Active |
-| [tranhoangtu-it.github.io](https://github.com/tranhoangtu-it/tranhoangtu-it.github.io) | HTML | Personal portfolio website | Active |
-
-### **Recent Open Source Contributions**
-
-**HKUDS/nanobot** - Implemented proxy support for Telegram channel
-- Added SOCKS5 proxy support with httpx integration
-- Enhanced configuration management for proxy settings
-
-**openclaw/openclaw** - Fixed A2UI bundle node resolution on Windows
-- Resolved path handling cross-platform compatibility
-- Improved Windows-specific node resolution
-
-**Community Contributions**
-- Pull requests and code reviews in multiple repositories
-- Active contributor to open-source projects
-
----
-
-## 📊 GitHub Statistics
-
-```
-📈 194 GitHub contributions (last year)
-📦 25+ repositories maintained
-✨ 121 commits in recent sprint
-👀 3+ active code reviews
-🚀 Active contributor to multiple open-source projects
-💪 Developer Program Member
-```
-
----
-
-## 🎓 Continuous Learning & Focus Areas
-
-Actively staying current with:
-- Advanced AI/ML integration patterns
-- Cloud-native architecture and serverless computing
-- Modern DevOps and infrastructure-as-code
-- Healthcare technology standards and compliance
-- Open-source community best practices
-
----
-
-## 💬 Let's Connect
-
-I'm interested in discussing:
-
-- 🏢 Challenging enterprise-scale technical projects
-- 👨‍🏫 Technology mentoring and team leadership
-- 🔄 Open-source collaboration opportunities
-- 🏗️ System architecture and design patterns
-- 🤖 AI/ML integration solutions
-
-**Reach Out:**
-- 📧 Email: [tranhoangtu.it@gmail.com](mailto:tranhoangtu.it@gmail.com)
-- 📱 Phone: [+84 822346193](tel:+84822346193)
-- 💼 LinkedIn: [tutranhoang-it](https://www.linkedin.com/in/tutranhoang-it)
-- 🐙 GitHub: [@tranhoangtu-it](https://github.com/tranhoangtu-it)
-
----
-
-<div align="center">
-  <p><strong>Made with ❤️ by Tu Tran Hoang</strong></p>
-  <p>
-    <a href="https://tuth.site">🌐 Visit my website</a> • 
-    <a href="https://github.com/tranhoangtu-it">💻 Explore my GitHub</a> •
-    <a href="https://www.linkedin.com/in/tutranhoang-it">💼 Connect on LinkedIn</a>
-  </p>
-  <p><strong>Last Updated: February 2026</strong></p>
-</div>
+**FPT University** — *Bachelor of Software Engineering* (Sep 2011 – Mar 2016 | Hanoi, Vietnam)
